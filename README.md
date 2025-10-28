@@ -1,2 +1,4 @@
 # Pratice_repo
-this is pratice 
+this is pratice and now it is completed
+
+
